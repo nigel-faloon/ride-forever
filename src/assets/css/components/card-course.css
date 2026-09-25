@@ -58,7 +58,7 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
 .course-card:hover,
 .course-card:focus-visible {
   border-color: var(--colour--border-contrast);
-  background-color: var(--colour--neutral-900);
+  background-color: var(--colour--background-secondary);
   transform: scale(1.02);
 }
 
