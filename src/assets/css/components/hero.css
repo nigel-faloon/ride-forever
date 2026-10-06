@@ -128,18 +128,49 @@ ol {
 
     /* Fallback */
     clip-path: shape(
-        from 98.56% 0%,
-        hline to 1.44%,
-        curve to 0% 2.56% with 0.64% 0% / 0% 1.15%,
-        vline to 71.75%,
-        curve to 0.42% 73.57% with 0% 72.43% / 0.15% 73.09%,
-        line to 14.84% 99.25%,
-        curve to 15.85% 100% with 15.11% 99.73% / 15.47% 100%,
-        hline to 98.56%,
-        curve to 100% 97.44% with 99.36% 100% / 100% 98.85%,
-        vline to 2.56%,
-        curve to 98.56% 0% with 100% 1.15% / 99.36% 0%,
-        close
+
+      /* Top-left corner */
+      from 10px 0,
+      curve to 0 10px
+        with 4.477px 0
+        / 0 4.477px,
+
+      /* Left edge */
+      line to 0 calc(100% - 91.062px),
+
+      /* Curve into diagonal */
+      curve to 3.518px calc(100% - 82.573px)
+        with 0 calc(100% - 87.878px)
+        / 1.266px calc(100% - 84.824px),
+
+      /* Diagonal */
+      line to 82.645px calc(100% - 3.511px),
+
+      /* Curve out of diagonal */
+      curve to 91.126px 100%
+        with 84.895px calc(100% - 1.263px)
+        / 87.946px 100%,
+
+      /* Bottom edge */
+      line to calc(100% - 10px) 100%,
+
+      /* Bottom-right corner */
+      curve to 100% calc(100% - 10px)
+        with calc(100% - 4.477px) 100%
+        / 100% calc(100% - 4.477px),
+
+      /* Right edge */
+      line to 100% 10px,
+
+      /* Top-right corner */
+      curve to calc(100% - 10px) 0
+        with 100% 4.477px
+        / calc(100% - 4.477px) 0,
+
+      /* Top edge */
+      line to 10px 0,
+
+      close
     );
 }
 
@@ -149,18 +180,50 @@ ol {
         clip-path: none;
 
         border-shape: shape(
-            from 98.56% 0%,
-            hline to 1.44%,
-            curve to 0% 2.56% with 0.64% 0% / 0% 1.15%,
-            vline to 71.75%,
-            curve to 0.42% 73.57% with 0% 72.43% / 0.15% 73.09%,
-            line to 14.84% 99.25%,
-            curve to 15.85% 100% with 15.11% 99.73% / 15.47% 100%,
-            hline to 98.56%,
-            curve to 100% 97.44% with 99.36% 100% / 100% 98.85%,
-            vline to 2.56%,
-            curve to 98.56% 0% with 100% 1.15% / 99.36% 0%,
-            close
+  
+        /* Top-left corner */
+        from 10px 0,
+        curve to 0 10px
+          with 4.477px 0
+          / 0 4.477px,
+
+        /* Left edge */
+        line to 0 calc(100% - 91.062px),
+
+        /* Curve into diagonal */
+        curve to 3.518px calc(100% - 82.573px)
+          with 0 calc(100% - 87.878px)
+          / 1.266px calc(100% - 84.824px),
+
+        /* Diagonal */
+        line to 82.645px calc(100% - 3.511px),
+
+        /* Curve out of diagonal */
+        curve to 91.126px 100%
+          with 84.895px calc(100% - 1.263px)
+          / 87.946px 100%,
+
+        /* Bottom edge */
+        line to calc(100% - 10px) 100%,
+
+        /* Bottom-right corner */
+        curve to 100% calc(100% - 10px)
+          with calc(100% - 4.477px) 100%
+          / 100% calc(100% - 4.477px),
+
+        /* Right edge */
+        line to 100% 10px,
+
+        /* Top-right corner */
+        curve to calc(100% - 10px) 0
+          with 100% 4.477px
+          / calc(100% - 4.477px) 0,
+
+        /* Top edge */
+        line to 10px 0,
+
+        close
+
         );
     }
 }

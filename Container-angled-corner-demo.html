@@ -35,6 +35,65 @@
       max-width: 1000px;
       margin-inline: auto;
     }
+    
+     /* ----------------------------------
+       Clipped card
+       ---------------------------------- */
+
+    .image-border {
+      --corner-radius: 10px;
+      --cut-size: 41.286px;
+
+      padding: 32px;
+
+      background: #c07d5b;
+
+      clip-path: shape(
+
+        /* Top-left corner */
+        from 10px 0,
+        curve to 0 10px
+          with 4.477px 0
+          / 0 4.477px,
+
+        /* Left edge */
+        line to 0 calc(100% - 91.062px),
+
+        /* Curve into diagonal */
+        curve to 3.518px calc(100% - 82.573px)
+          with 0 calc(100% - 87.878px)
+          / 1.266px calc(100% - 84.824px),
+
+        /* Diagonal */
+        line to 82.645px calc(100% - 3.511px),
+
+        /* Curve out of diagonal */
+        curve to 91.126px 100%
+          with 84.895px calc(100% - 1.263px)
+          / 87.946px 100%,
+
+        /* Bottom edge */
+        line to calc(100% - 10px) 100%,
+
+        /* Bottom-right corner */
+        curve to 100% calc(100% - 10px)
+          with calc(100% - 4.477px) 100%
+          / 100% calc(100% - 4.477px),
+
+        /* Right edge */
+        line to 100% 10px,
+
+        /* Top-right corner */
+        curve to calc(100% - 10px) 0
+          with 100% 4.477px
+          / calc(100% - 4.477px) 0,
+
+        /* Top edge */
+        line to 10px 0,
+
+        close
+      );
+    }
 
 
     /* ----------------------------------
@@ -121,6 +180,12 @@
        Different sizes for testing
        ---------------------------------- */
 
+    .shape--image {
+      width: min(100%, 497px);
+      aspect-ratio: 1.785;
+      /*min-height: 280px;*/
+    }
+
     .card--original {
       width: min(100%, 497px);
       min-height: 280px;
@@ -143,6 +208,15 @@
 <body>
 
   <main class="demo">
+
+      <div class="image-border shape--image">
+      <h2>Original proportions</h2>
+
+      <p>
+        This card matches the original 497 × 280px SVG.
+      </p>
+    </div>
+
 
     <div class="card card--original">
       <h2>Original proportions</h2>
