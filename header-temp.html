@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Ride Forever | Header</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="js/site-header.js" defer></script>
+	</head>
+	<body class="header-preview">
+		<header class="site-header">
+			<div class="site-header__topbar">
+				<a class="site-header__brand" href="/" aria-label="Ride Forever home">
+					<picture>
+						<source media="(min-width: 1024px)" srcset="public/images/ride-forever-logo-desktop.svg" />
+						<source media="(min-width: 768px)" srcset="public/images/ride-forever-logo-tablet.svg" />
+						<img src="public/images/ride-forever-logo-mobile.svg" alt="" />
+					</picture>
+				</a>
+				<button
+					class="site-header__menu-button"
+					type="button"
+					aria-label="Open navigation"
+					aria-expanded="false"
+					aria-controls="site-header-navigation"
+				>
+					<img src="public/images/icons/menu.svg" alt="" aria-hidden="true" />
+					<span class="site-header__visually-hidden">Open navigation</span>
+				</button>
+			</div>
+			<nav class="site-header__navigation" id="site-header-navigation" aria-label="Primary navigation">
+				<ul class="site-header__nav-list">
+					<li>
+						<a class="site-header__nav-link" href="/improve-your-skills">
+							<span class="site-header__nav-name">Improve your skills</span>
+							<span class="site-header__nav-translation" lang="mi">Whakapakari ake ō pūkenga</span>
+						</a>
+					</li>
+					<li>
+						<a class="site-header__nav-link" href="/bike-and-gear">
+							<span class="site-header__nav-name">Bike &amp; Gear</span>
+							<span class="site-header__nav-translation" lang="mi">Ngā rawa motopaika</span>
+						</a>
+					</li>
+					<li>
+						<a class="site-header__nav-link" href="/maintenance-and-tips">
+							<span class="site-header__nav-name">Maintenance &amp; Tips</span>
+							<span class="site-header__nav-translation" lang="mi">Te whakatikatika motopaika</span>
+						</a>
+					</li>
+					<li>
+						<a class="site-header__nav-link" href="/rider-information">
+							<span class="site-header__nav-name">Rider information</span>
+							<span class="site-header__nav-translation" lang="mi">Te mahi a tō moni</span>
+						</a>
+					</li>
+					<li>
+						<a class="site-header__nav-link" href="/riding-in-new-zealand">
+							<span class="site-header__nav-name">Riding in New Zealand</span>
+							<span class="site-header__nav-translation" lang="mi">Te eke pahikara ki Aotearoa</span>
+						</a>
+					</li>
+				</ul>
+			</nav>
+		</header>
+	</body>
+</html>
