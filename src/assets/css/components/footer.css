@@ -133,7 +133,7 @@
 }
 
 .site-footer__partner-bar {
-  border-top: calc(var(--border-width--200) * 1px) solid var(--colour--border-muted);
+  border-top: calc(var(--border-width--100) * 1px) solid var(--colour--border-muted);
   display: flex;
   justify-content: center;
 }

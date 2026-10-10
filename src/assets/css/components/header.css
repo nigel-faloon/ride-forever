@@ -5,7 +5,7 @@
 .site-header {
   --site-header-control-size: calc(var(--space--500) + var(--space--050));
   background-color: var(--colour-fixed--background-dark);
-  border-bottom: calc(var(--border-width--200) * 1px) solid var(--colour--border-muted);
+  border-bottom: calc(var(--border-width--100) * 1px) solid var(--colour--border-muted);
   color: var(--colour-fixed--link-ondark);
 }
 
