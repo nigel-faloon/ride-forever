@@ -130,8 +130,8 @@
   font: var(--text--sans--body-md);
   letter-spacing: var(--text--sans--body-md-tracking);
   color: var(--colour-fixed--link-white);
-  text-decoration: underline var(--colour-fixed--link-underline-ondark);
-  text-underline-offset: 4px;
+  text-decoration: underline var(--colour--foreground-link-neutral-underline);
+  text-underline-offset: var(--space--050);
   transition: text-decoration-color 200ms; /* Smooth transition for scale effect */
 }
 

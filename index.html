@@ -149,18 +149,19 @@
       </div>
 
     <main class="page-body">
-      <section id="link-1" class="page-body__section">
-        <h2>Link 1</h2>
-        <p>Page content goes here.</p>
-      </section>
-      <!-- <section id="link-2" class="page-body__section">
-        <h2>Link 2</h2>
-        <p>Page content goes here.</p>
-      </section> -->
-      <section id="link-2" class="course-selection" aria-labelledby="course-selection-title">
+        <!-- <section id="link-1" class="course-selection" aria-labelledby="course-selection-title">
 			<div class="course-selection__inner">
 				<header class="course-selection__header">
 					<h2 id="course-selection-title">Which course is best for you?</h1>
+				</header>
+				<div class="course-grid">
+				</div>
+			</div>
+		</section> -->
+      <section id="link-2" class="course-selection" aria-labelledby="course-selection-title">
+			<div class="course-selection__inner">
+				<header class="course-selection__header">
+					<h2 id="course-selection-title">Which course is best for you?</h2>
 				</header>
 				<div class="course-grid">
 					<article class="course-card">
@@ -210,11 +211,88 @@
 				</div>
 			</div>
 		</section>
-      <section id="link-3" class="page-body__section">
-        <h2>Link 3</h2>
-        <p>Page content goes here.</p>
-      </section>
-    </main>
+        <section id="link-3" class="course-selection" aria-labelledby="course-selection-title">
+			<div class="course-selection__inner">
+				<header class="course-selection__header">
+					<h2 id="course-selection-title">Find a course near you</h2>
+				</header>
+				<div class="provider-finder">
+					<div class="provider-finder__filters">
+						<label class="provider-finder__label" for="provider-region">Select a region</label>
+						<div class="provider-finder__select-wrap">
+							<select class="provider-finder__select" id="provider-region" name="region">
+								<option value="all">All regions</option>
+								<option value="Northland">Northland</option>
+								<option value="Auckland">Auckland</option>
+								<option value="Waikato">Waikato</option>
+								<option value="Wellington">Wellington</option>
+								<option value="Gisborne">Gisborne</option>
+								<option value="Manawatu/Whanganui">Manawatu/Whanganui</option>
+								<option value="Bay of Plenty">Bay of Plenty</option>
+								<option value="Taranaki">Taranaki</option>
+								<option value="Hawkes Bay">Hawkes Bay</option>
+								<option value="Nelson">Nelson</option>
+								<option value="Marlborough">Marlborough</option>
+								<option value="West Coast">West Coast</option>
+								<option value="Canterbury">Canterbury</option>
+								<option value="Otago">Otago</option>
+								<option value="Southland">Southland</option>
+							</select>
+							<img class="provider-finder__select-icon" src="public/images/icons/caret-down-bold.svg" alt="" aria-hidden="true" width="16" height="16" />
+						</div>
+					</div>
+					<section class="provider-finder__results" aria-labelledby="provider-results-count">
+						<p class="provider-finder__count" id="provider-results-count">Showing: 4 training providers</p>
+						<article class="provider-card" aria-labelledby="provider-ornsby-title">
+							<h3 class="provider-card__title" id="provider-ornsby-title">Ornsby Motorcycle Training</h3>
+							<div class="provider-card__body">
+								<div class="provider-card__location">
+									<p class="provider-card__location-heading"><span class="provider-card__map-pin" aria-hidden="true"></span>Course locations</p>
+									<p class="provider-card__location-copy">Canterbury, Otago, Southland and the West Coast. OMT will do their best to accommodate other locations.</p>
+								</div>
+								<picture class="provider-card__image provider-card__image--compact">
+									<source media="(min-width: 1280px)" srcset="public/images/provider-ornsby-1280.png" />
+									<source media="(min-width: 1024px)" srcset="public/images/provider-ornsby-1024.png" />
+									<source media="(min-width: 768px)" srcset="public/images/provider-ornsby-1280.png" />
+									<img src="public/images/provider-ornsby-mobile.png" alt="Motorcycle training session with riders practising on a road course" width="561" height="374" />
+								</picture>
+								<picture class="provider-card__image provider-card__image--expanded">
+									<source media="(min-width: 1280px)" srcset="public/images/provider-ornsby-1280.png" />
+									<source media="(min-width: 1024px)" srcset="public/images/provider-ornsby-1024.png" />
+									<source media="(min-width: 768px)" srcset="public/images/provider-ornsby-1280.png" />
+									<img src="public/images/provider-ornsby-mobile-expanded.png" alt="" aria-hidden="true" width="312" height="176" />
+								</picture>
+								<div class="provider-card__content">
+									<p class="provider-card__description">Ornsby Motorcycle Training has been part of the Ride Forever programme since its inception and has helped thousands of South Island riders sharpen their skills, build confidence and get more enjoyment from every ride.</p>
+									<details class="provider-card__details">
+										<summary>
+											<span class="provider-card__read-more">Read more</span>
+											<span class="provider-card__read-less">Read less</span>
+											<img class="provider-card__caret provider-card__caret--down" src="public/images/icons/caret-down.svg" alt="" aria-hidden="true" width="20" height="20" />
+											<img class="provider-card__caret provider-card__caret--up" src="public/images/icons/caret-up.svg" alt="" aria-hidden="true" width="20" height="20" />
+										</summary>
+										<div class="provider-card__expanded-copy">
+											<p class="provider-card__description">Led by former national-level racer Dan Ornsby, our growing team of passionate, highly experienced instructors share a common goal: helping every rider become safer, smoother and more confident on the road. While Dan's racing background brings a wealth of advanced riding knowledge, our coaching is built around real-world riding and practical skills that every motorcyclist can use. Whether you're new or returning to riding, commuting every day or exploring New Zealand's incredible roads, our courses are designed to be relaxed, enjoyable and packed with practical techniques you can apply immediately. Ornsby Motorcycle Training delivers Ride Forever courses throughout Canterbury, Otago, Southland and the West Coast, with training available from Kaikōura to Bluff. We pride ourselves on creating a welcoming environment where riders of all ages and experience levels can continue learning, challenge themselves and ride away with greater confidence. Our mission is simple: help every rider enjoy motorcycling more and make sure they return home safely after every ride.</p>
+										</div>
+									</details>
+								</div>
+							</div>
+							<footer class="provider-card__footer">
+								<div class="provider-card__gear-detail">
+									<img class="provider-card__gear-icon" src="public/images/icons/helmet.svg" alt="" aria-hidden="true" width="20" height="20" />
+									<p class="provider-card__gear-copy">This provider offers bike hire. Gear is supplied at no cost. Offers private courses, cruiser only and ladies only courses.</p>
+								</div>
+								<a class="button button--md button--brand button--solid provider-card__website-link" href="https://www.ornsby.co.nz/" aria-label="Go to Ornsby Motorcycle Training website">
+									<span>Go to website</span>
+									<img class="provider-card__website-icon" src="public/images/icons/arrow-up-right.svg" alt="" aria-hidden="true" width="20" height="20" />
+								</a>
+							</footer>
+						</article>
+					</section>
+				</div>
+			</div>
+		</section>
+        </main>
 
 		<footer class="site-footer">
 			<div class="site-footer__navigation">

@@ -287,7 +287,6 @@ ol {
     flex: 0 0 calc(100% + 5vw);
     width: calc(100% + 5vw);
     margin-right: -5vw;
-    aspect-ratio: 135 / 76;
   }
 
 }

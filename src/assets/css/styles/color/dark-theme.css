@@ -56,8 +56,8 @@
 --colour--foreground-loading: var(--colour-functional--blue-500);
 
 /* foreground link colours */
-/* '--colour--link' is used to colour text links and the underline decoration*/
-/* '--colour--link-underline' is used to target the text-decoration of underlined links */
+/* '--colour--foreground-link' is used to colour text links and the underline decoration*/
+/* '--colour--forground-link-underline' is used to target the text-decoration of underlined links */
   --colour--foreground-link: var(--colour--yellow-300);
   --colour--foreground-link_hover: var(--colour-alpha--yellow-300-88);
   --colour--foreground-link_active: var(--colour--yellow-400);

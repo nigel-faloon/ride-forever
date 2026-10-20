@@ -56,9 +56,9 @@
 --grid-space--gutter: var(--space--200);
 
 /* flow spaces */
---flow-space--sm: var(--space--200);
---flow-space--md: var(--space--300);
---flow-space--lg: var(--space--400);
+--flow-space--sm: var(--space--250);
+--flow-space--md: var(--space--400);
+--flow-space--lg: var(--space--500);
 
 /* card spaces */
 --card--padding: var(--space--300);
@@ -72,8 +72,8 @@
   --width--site-gutter: var(--space--300);
   --section-space--standard: var(--space--800);
   --section-space--spacious: var(--space--1000);
-  --flow-space--sm: var(--space--250);
-  --flow-space--md: var(--space--400);
+  --flow-space--sm: var(--space--300);
+  --flow-space--md: var(--space--500);
   --flow-space--lg: var(--space--600);  
   }
 }
