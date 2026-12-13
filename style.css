@@ -26,6 +26,11 @@ this layer should be relatively easy to style.
 @import url("src/assets/css/components/index.css");
 
 /**
+Typography – styles for text elements throughout the project.
+*/
+@import url("src/assets/css/styles/typography.css");
+
+/**
 Utilities – single-purpose classes that are used to apply styles to elements.
 */
 @import url("src/assets/css/styles/utilities.css");

@@ -1,0 +1,262 @@
+:root {
+
+/* 1. Primitive Layer — compiled from tokens/typography.json */
+
+/* font-family */
+--font-family--base: "Satoshi-Variable", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, BlinkMacSystemFont, base-serif, base-serif;
+
+/* font-scale - fixed sizes */
+--font-scale--10: 10;
+--font-scale--12: 12;
+--font-scale--14: 14;
+--font-scale--16: 16;
+--font-scale--18: 18;
+--font-scale--20: 20;
+--font-scale--22: 22;
+--font-scale--24: 24;
+--font-scale--28: 28;
+--font-scale--32: 32;
+--font-scale--36: 36;
+--font-scale--40: 40;
+--font-scale--44: 44;
+--font-scale--48: 48;
+--font-scale--52: 52;
+--font-scale--56: 56;
+--font-scale--60: 60;
+--font-scale--64: 64;
+--font-scale--68: 68;
+--font-scale--72: 72;
+--font-scale--76: 76;
+--font-scale--80: 80;
+--font-scale--84: 84;
+--font-scale--88: 88;
+--font-scale--92: 92;
+
+/* font-scale - fluid heading sizes */
+/* @link https://madegooddesigns.com/tools/clamp-calculator/#a=320%2C1472%2C16%2Cvw%2C3%3Bfont-scale-heading-xs%3A18-20%7Cfont-scale-heading-sm%3A22-24%7Cfont-scale-heading-md%3A24-28%7Cfont-scale-heading-lg%3A28-32%7Cfont-scale-heading-xl%3A32-36%7Cfont-scale-heading-2xl%3A36-40%7Cfont-scale-display-lg%3A40-56%7Cfont-scale-display-xl%3A48-72%7Cfont-scale-display-2xl%3A56-88 */
+--font-scale--heading-xs: clamp(1.125rem, 1.09rem + 0.174vw, 1.25rem);
+--font-scale--heading-sm: clamp(1.375rem, 1.34rem + 0.174vw, 1.5rem);
+--font-scale--heading-md: clamp(1.5rem, 1.431rem + 0.347vw, 1.75rem);
+--font-scale--heading-lg: clamp(1.75rem, 1.681rem + 0.347vw, 2rem);
+--font-scale--heading-xl: clamp(2rem, 1.931rem + 0.347vw, 2.25rem);
+--font-scale--heading-2xl: clamp(2.25rem, 2.181rem + 0.347vw, 2.5rem);
+--font-scale--display-lg: clamp(2.5rem, 2.222rem + 1.389vw, 3.5rem);
+--font-scale--display-xl: clamp(3rem, 2.583rem + 2.083vw, 4.5rem);
+--font-scale--display-2xl: clamp(3.5rem, 2.944rem + 2.778vw, 5.5rem);
+
+/* font-weight */
+--font-weight--base-light: 300;
+--font-weight--base-regular: 400;
+--font-weight--base-medium: 500;
+--font-weight--base-bold: 700;
+--font-weight--base-black: 900;
+
+/* line-height */
+--font-line-height--none: 0;
+--font-line-height--close: 1.125;
+--font-line-height--tight: 1.25;
+--font-line-height--snug: 1.375;
+--font-line-height--normal: 1.5;
+--font-line-height--relaxed: 1.625;
+
+/* line-height body */
+--font-line-height--body-xl: 28;
+--font-line-height--body-lg: 24;
+--font-line-height--body-md: 22;
+--font-line-height--body-sm: 20;
+--font-line-height--body-xs: 16;
+
+/* letter-spacing (tracking) */
+--font-tracking--tighter: -0.025em; /* tight tracking for display headings */
+--font-tracking--tight: -0.015em;
+--font-tracking--normal: 0;
+--font-tracking--wide: 0.015em;
+--font-tracking--wider: 0.025em;
+
+/* To simplify the system further, we could look at introducing a "fluid" letter-spacing scale for headings,
+see how it's done here: https://cloudfour.com/thinks/responsive-letter-spacing/  */
+
+}
+
+body {
+  font-family: var(--font-family--base);
+}
+
+/* SEMANTIC TYPOGRAPHY */
+
+/* Define layer order */
+@layer reset, default, utilities;
+
+
+/* 1. Reset styles */
+@layer reset {  /* CSS reset */
+    * {
+    padding: 0;
+    margin: 0;
+   }
+}
+
+/* 2. Default styles */
+@layer default {
+
+    h1 {
+        font-size: var(--font-scale--display-xl);
+        font-weight: var(--font-weight--base-black);
+        line-height: var(--font-line-height--close);
+        letter-spacing: var(--font-tracking--tight);
+        color: var(--colour--foreground-primary);
+        text-transform: uppercase;
+    }
+
+    h2 {
+        font-size: var(--font-scale--heading-xl);
+    }
+
+    h3 {
+        font-size: var(--font-scale--heading-lg);
+    }
+
+    h4 {
+        font-size: var(--font-scale--heading-md);
+    }
+
+    h5 {
+        font-size: var(--font-scale--heading-sm);
+    }
+
+    h6 {
+        font-size: var(--font-scale--heading-xs);
+    }
+
+    /* Shared heading properties */
+
+    :is(h2, h3, h4, h5, h6) {
+        font-weight: var(--font-weight--base-medium);
+        line-height: var(--font-line-height--tight);
+        letter-spacing: var(--font-tracking--normal);
+        color: var(--colour--foreground-primary);
+    }
+
+    /* Body typography */
+
+    :is(p, ul, ol){
+        font-size: var(--font-scale--16);
+        font-weight: var(--font-weight--base-regular);
+        line-height: var(--font-line-height--relaxed);
+        letter-spacing: var(--font-tracking--wide);
+        color: var(--colour--foreground-secondary);
+    }
+
+    :is(ol, ul) {
+        /* list-style-position: inside; */
+        padding-left: 1.5rem
+    }
+}
+
+/* 3. Typography utility classes — map 1:1 to Figma text styles
+Can be applied to any HTML element and override base styles */
+@layer utilities {
+    :is(
+      .text--brand-display-2xl,
+      .text--brand-display-xl,
+      .text--brand-display-lg
+    ) {
+      font-weight: var(--font-weight--base-black);
+      line-height: var(--font-line-height--close);
+      letter-spacing: var(--font-tracking--tight);
+      text-transform: uppercase;
+    }
+    :is(
+      .text--brand-heading-2xl,
+      .text--brand-heading-xl,
+      .text--brand-heading-lg,
+      .text--brand-heading-md,
+      .text--brand-heading-sm,
+      .text--brand-heading-xs
+    ) {
+      font-weight: var(--font-weight--base-medium);
+      line-height: var(--font-line-height--tight);
+      letter-spacing: var(--font-tracking--tight);
+    }
+    :is(.text--brand-heading-lg, .text--brand-heading-md, .text--brand-heading-sm, .text--brand-heading-xs) {
+      letter-spacing: var(--font-tracking--normal);
+    }
+    .text--brand-display-2xl {
+      font-size: var(--font-scale--display-2xl);
+    }
+    .text--brand-display-xl {
+      font-size: var(--font-scale--display-xl);
+    }
+    .text--brand-display-lg {
+      font-size: var(--font-scale--display-lg);
+    }
+    .text--brand-heading-2xl {
+      font-size: var(--font-scale--heading-2xl);
+    }
+    .text--brand-heading-xl {
+      font-size: var(--font-scale--heading-xl);
+    }
+    .text--brand-heading-lg {
+      font-size: var(--font-scale--heading-lg);
+    }
+    .text--brand-heading-md {
+      font-size: var(--font-scale--heading-md);
+    }
+    .text--brand-heading-sm {
+      font-size: var(--font-scale--heading-sm);
+    }
+    .text--brand-heading-xs {
+      font-size: var(--font-scale--heading-xs);
+    }
+    :is(
+      .text--base-prose-xl,
+      .text--base-prose-lg,
+      .text--base-prose-md,
+      .text--base-prose-sm,
+      .text--base-prose-xs,
+      .text--base-body-xl,
+      .text--base-body-lg,
+      .text--base-body-md,
+      .text--base-body-sm,
+      .text--base-body-xs
+      ) {
+      font-weight: var(--font-weight--base-regular);
+      line-height: var(--font-line-height--relaxed);
+      letter-spacing: var(--font-tracking--wide);
+    }
+    :is(.text--base-prose-xl, .text--base-body-xl) {
+      font-size: var(--font-scale--20);
+    }
+    :is(.text--base-prose-lg, .text--base-body-lg) {
+      font-size: var(--font-scale--18);
+    }
+    :is(.text--base-prose-md, .text--base-body-md) {
+      font-size: var(--font-scale--16);
+    }
+    :is(.text--base-prose-sm, .text--base-body-sm) {
+      font-size: var(--font-scale--14);
+    }
+    :is(.text--base-prose-xs, .text--base-body-xs) {
+      font-size: var(--font-scale--12);
+    } 
+    .text--base-body-xl{
+      line-height: var(--font-line-height--body-xl);
+    }
+    .text--base-body-lg {
+      line-height: var(--font-line-height--body-lg);
+    }
+    .text--base-body-md {
+      line-height: var(--font-line-height--body-md);
+    }
+    .text--base-body-sm {
+      line-height: var(--font-line-height--body-sm);
+    }
+    .text--base-body-xs {
+      line-height: var(--font-line-height--body-xs);
+    }
+    .text--base-eyebrow-sm {
+      font-weight: var(--font-weight--base-medium);
+      font-size: var(--font-scale--14);
+      line-height: var(--font-line-height--body-xs);
+    } 
+}

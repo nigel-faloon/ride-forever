@@ -112,15 +112,25 @@
   border-radius: var(--border-radius--075);
   color: var(--colour-fixed--link-ondark);
   display: block;
-  font: var(--text--sans--body-md);
-  letter-spacing: var(--text--sans--body-md-tracking);
+  font: var(--text--base--body-md);
+  letter-spacing: var(--text--base--body-md-tracking);
   padding: var(--space--150) var(--space--150);
   text-decoration: none;
+  height: 100%;
+
+  /* Interaction */
+  cursor: pointer;
+  transition: background-color 300ms ease;
+
 }
 
 .site-header__nav-link:hover,
 .site-header__nav-link:active {
   background-color: var(--colour--background-primary_hover);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 .site-header__nav-name,
@@ -129,12 +139,21 @@
 }
 
 .site-header__nav-name {
-  font-weight: var(--font-weight--sans-bold);
+  font-weight: var(--font-weight--base-bold);
 }
 
 .site-header__nav-translation {
   color: var(--colour--foreground-brand-primary);
-  font-weight: var(--font-weight--sans-regular);
+  font-weight: var(--font-weight--base-regular);
+}
+
+
+.site-header__nav-link:hover span,
+.site-header__nav-link:active span {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 .site-header__visually-hidden {

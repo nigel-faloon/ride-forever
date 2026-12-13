@@ -1,9 +1,9 @@
 /* Button component default values */
 :root {
   --button--border-radius: var(--border-radius--round);
-  --button-font: var(--text--sans--body-md);
-  --button-line-height: var(--text--sans--body-md-line-height);
-  --button-font-weight: var(--font-weight--sans-bold);
+  --button-font: var(--text--base--body-md);
+  --button-line-height: var(--text--base--body-md-line-height);
+  --button-font-weight: var(--font-weight--base-bold);
   --button-padding-x: var(--space--250);
   --button-gap: var(--space--100);
   --button-height: 40px;
@@ -43,25 +43,25 @@
   --button-height: 32px;
   --button-padding-x: var(--space--150);
   --button-gap: var(--space--075);
-  --button-font: var(--text--sans--body-sm);
-  --button-line-height: var(--text--sans--body-sm-line-height);
+  --button-font: var(--text--base--body-sm);
+  --button-line-height: var(--text--base--body-sm-line-height);
 }
 
 .button--md {
   --button-height: 40px;
   --button-padding-x: var(--space--250);
   --button-gap: var(--space--100);
-  --button-font: var(--text--sans--body-md);
-  --button-line-height: var(--text--sans--body-md-line-height);
+  --button-font: var(--text--base--body-md);
+  --button-line-height: var(--text--base--body-md-line-height);
 }
 
 .button--lg {
   --button-height: 56px;
   --button-padding-x: var(--space--250);
   --button-gap: var(--space--125);
-  --button-font: var(--text--sans--body-lg);
-  --button-line-height: var(--text--sans--body-lg-line-height);
-  --button-font-weight: var(--font-weight--sans-bold);
+  --button-font: var(--text--base--body-lg);
+  --button-line-height: var(--text--base--body-lg-line-height);
+  --button-font-weight: var(--font-weight--base-bold);
 }
 
 /* button styles (colour family) */

@@ -1,0 +1,63 @@
+/* The select css and wrapper css should be moved to a new file */
+
+.select__label {
+  color: var(--colour--foreground-primary);
+  display: block;
+  font-family: var(--font-family--base);
+  font-size: calc(var(--font-scale--18) * 1px);
+  font-weight: var(--font-weight--base-medium);
+  letter-spacing: var(--font-tracking--wide);
+  line-height: calc(var(--font-line-height--body-400) * 1px);
+  margin-block-end: var(--space--150);
+}
+
+.select-wrap {
+  position: relative;
+}
+
+.select__input {
+  appearance: none;
+  background-color: var(--colour--background-primary);
+  border: calc(var(--border-width--100) * 1px) solid var(--colour--border-field-rest);
+  border-radius: var(--border-radius--075);
+  box-sizing: border-box;
+  color: var(--colour--foreground-secondary);
+  cursor: pointer;
+  font-family: var(--font-family--base);
+  font-size: calc(var(--font-scale--18) * 1px);
+  font-weight: var(--font-weight--base-regular);
+  letter-spacing: var(--font-tracking--wide);
+  line-height: calc(var(--font-line-height--body-400) * 1px);
+  min-height: calc(var(--space--600) * 1px);
+  padding: var(--space--100) calc(var(--space--400) + var(--space--100)) var(--space--100) var(--space--125);
+  width: 100%;
+}
+
+.select__input:hover {
+  border-color: var(--colour--border-field-hover);
+}
+
+.select__input:focus-visible {
+  border-color: var(--colour--border-field-selected);
+  outline: calc(var(--border-width--300) * 1px) solid var(--colour--border-focus-default);
+  /*outline-offset: var(--space--025);*/
+}
+
+.select__icon {
+  height: 16px;
+  pointer-events: none;
+  position: absolute;
+  right: var(--space--150);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+}
+
+.Filter-results__count {
+  color: var(--colour--foreground-tertiary);
+  font: var(--text--base--body-md);
+  letter-spacing: var(--text--base--body-md-tracking);
+  margin: 0 0 var(--space--150);
+}
+
+

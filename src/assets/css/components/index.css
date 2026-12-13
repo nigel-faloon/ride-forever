@@ -1,8 +1,11 @@
 @import url("./site.css");
+@import url("./breadcrumbs.css");
 @import url("./header.css");
 @import url("./footer.css");
 @import url("./button.css");
 @import url("./card-course.css");
-@import url("./course-provider.css");
+@import url("./card-provider.css");
+@import url("./select.css");
 @import url("./hero.css");
+@import url("./prose.css");
 @import url("./in-page-navigation.css");

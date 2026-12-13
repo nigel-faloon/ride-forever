@@ -132,7 +132,7 @@
 /* TYPOGRAPHY */
 
 /* font-family */
---font-family--sans: "Satoshi-Variable", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, BlinkMacSystemFont, sans-serif, sans-serif;
+--font-family--base: "Satoshi-Variable", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, BlinkMacSystemFont, base-serif, base-serif;
 
 /* font-size */
 --font-scale--10: 10;
@@ -162,16 +162,11 @@
 --font-scale--92: 92;
 
 /* font-weight */
---font-weight--display-light: 155;
---font-weight--display-book: 228;
---font-weight--display-regular: 414;
---font-weight--display-medium: 469;
---font-weight--display-semibold: 617;
---font-weight--sans-light: 300;
---font-weight--sans-regular: 400;
---font-weight--sans-medium: 500;
---font-weight--sans-bold: 700;
---font-weight--sans-black: 900;
+--font-weight--base-light: 300;
+--font-weight--base-regular: 400;
+--font-weight--base-medium: 500;
+--font-weight--base-bold: 700;
+--font-weight--base-black: 900;
 
 /* line-height*/
 --font-line-height--none: 0;
@@ -183,11 +178,11 @@
 
 
 /* line-height body*/
---font-line-height--body-500: 28;
---font-line-height--body-400: 24;
---font-line-height--body-300: 22;
---font-line-height--body-200: 20;
---font-line-height--body-100: 16;
+--font-line-height--body-xl: 28;
+--font-line-height--body-lg: 24;
+--font-line-height--body-md: 22;
+--font-line-height--body-sm: 20;
+--font-line-height--body-xs: 16;
 
 /* letter-spacing (tracking) */
 --font-tracking--tighter: -0.025em;
@@ -200,74 +195,74 @@
 /* variables below are an effort to mimic the typography system in Figma, which wraps up all vales in one style. We can get close but the latter-sapcing can't be capture in the values shorthand sadly : ( */
 
 /* fixed size text styles */
---text--sans--body-xl: 400 1.25rem/1.75rem var(--font-family--sans);
---text--sans--body-xl-tracking: var(--font-tracking--wide);
---text--sans--body-lg: 400 1.125rem/1.5rem var(--font-family--sans);
---text--sans--body-lg-tracking: var(--font-tracking--wide);
---text--sans--body-md: 400 1rem/1.375rem var(--font-family--sans);
---text--sans--body-md-tracking: var(--font-tracking--wider);
---text--sans--body-sm: 400 0.875rem/1.25rem var(--font-family--sans);
---text--sans--body-sm-tracking: var(--font-tracking--wider);
---text--sans--body-xs: 400 0.75rem/1rem var(--font-family--sans);
---text--sans--body-xs-tracking: var(--font-tracking--wider);
---text--sans--prose-xl: 400 1.25rem/1.625 var(--font-family--sans);
---text--sans--prose-xl-tracking: var(--font-tracking--wide);
---text--sans--prose-lg: 400 1.125rem/1.625 var(--font-family--sans);
---text--sans--prose-lg-tracking: var(--font-tracking--wide);
---text--sans--prose-md: 400 1rem/1.625 var(--font-family--sans);
---text--sans--prose-md-tracking: var(--font-tracking--wider);
---text--sans--prose-sm: 400 0.875rem/1.625 var(--font-family--sans);
---text--sans--prose-sm-tracking: var(--font-tracking--wider);
---text--sans--prose-xs: 400 0.75rem/1.625 var(--font-family--sans);
---text--sans--prose-xs-tracking: var(--font-tracking--wider);
---text--sans--eyebrow-lg: 700 1.125rem/1.5rem var(--font-family--sans);
---text--sans--eyebrow-lg-tracking: var(--font-tracking--wide);
---text--sans--eyebrow-lg-transform: uppercase;
---text--sans--eyebrow-md: 700 1rem/1.375rem var(--font-family--sans);
---text--sans--eyebrow-md-tracking: var(--font-tracking--wider);
---text--sans--eyebrow-md-transform: uppercase;
---text--sans--eyebrow-sm: 700 0.875rem/1.25rem var(--font-family--sans);
---text--sans--eyebrow-sm-tracking: var(--font-tracking--wider);
---text--sans--eyebrow-sm-transform: uppercase;
---text--sans--eyebrow-xs: 700 0.75rem/1rem var(--font-family--sans);
---text--sans--eyebrow-xs-tracking: var(--font-tracking--wider);
---text--sans--eyebrow-xs-transform: uppercase;
+--text--base--body-xl: 400 1.25rem/1.75rem var(--font-family--base);
+--text--base--body-xl-tracking: var(--font-tracking--wide);
+--text--base--body-lg: 400 1.125rem/1.5rem var(--font-family--base);
+--text--base--body-lg-tracking: var(--font-tracking--wide);
+--text--base--body-md: 400 1rem/1.375rem var(--font-family--base);
+--text--base--body-md-tracking: var(--font-tracking--wider);
+--text--base--body-sm: 400 0.875rem/1.25rem var(--font-family--base);
+--text--base--body-sm-tracking: var(--font-tracking--wider);
+--text--base--body-xs: 400 0.75rem/1rem var(--font-family--base);
+--text--base--body-xs-tracking: var(--font-tracking--wider);
+--text--base--prose-xl: 400 1.25rem/1.625 var(--font-family--base);
+--text--base--prose-xl-tracking: var(--font-tracking--wide);
+--text--base--prose-lg: 400 1.125rem/1.625 var(--font-family--base);
+--text--base--prose-lg-tracking: var(--font-tracking--wide);
+--text--base--prose-md: 400 1rem/1.625 var(--font-family--base);
+--text--base--prose-md-tracking: var(--font-tracking--wider);
+--text--base--prose-sm: 400 0.875rem/1.625 var(--font-family--base);
+--text--base--prose-sm-tracking: var(--font-tracking--wider);
+--text--base--prose-xs: 400 0.75rem/1.625 var(--font-family--base);
+--text--base--prose-xs-tracking: var(--font-tracking--wider);
+--text--base--eyebrow-lg: 700 1.125rem/1.5rem var(--font-family--base);
+--text--base--eyebrow-lg-tracking: var(--font-tracking--wide);
+--text--base--eyebrow-lg-transform: uppercase;
+--text--base--eyebrow-md: 700 1rem/1.375rem var(--font-family--base);
+--text--base--eyebrow-md-tracking: var(--font-tracking--wider);
+--text--base--eyebrow-md-transform: uppercase;
+--text--base--eyebrow-sm: 700 0.875rem/1.25rem var(--font-family--base);
+--text--base--eyebrow-sm-tracking: var(--font-tracking--wider);
+--text--base--eyebrow-sm-transform: uppercase;
+--text--base--eyebrow-xs: 700 0.75rem/1rem var(--font-family--base);
+--text--base--eyebrow-xs-tracking: var(--font-tracking--wider);
+--text--base--eyebrow-xs-transform: uppercase;
 
 /* responsive text styles */
---text--sans--display-lg: 900 clamp(2.5rem, 6vw + 1rem, 3.5rem)/1.125 var(--font-family--sans);
---text--sans--display-lg-tracking: var(--font-tracking--tight);
---text--sans--heading-2xl: 500 2.25rem/1.25 var(--font-family--sans);
---text--sans--heading-2xl-tracking: var(--font-tracking--tight);
---text--sans--heading-xl: 500 2rem/1.25 var(--font-family--sans);
---text--sans--heading-xl-tracking: var(--font-tracking--tight);
---text--sans--heading-lg: 500 1.75rem/1.25 var(--font-family--sans);
---text--sans--heading-lg-tracking: var(--font-tracking--tight);
---text--sans--heading-md: 500 1.5rem/1.25 var(--font-family--sans);
---text--sans--heading-md-tracking: var(--font-tracking--normal);
---text--sans--heading-sm: 500 1.375rem/1.25 var(--font-family--sans);
---text--sans--heading-sm-tracking: var(--font-tracking--normal);
---text--sans--heading-xs: 500 1.125rem/1.25 var(--font-family--sans);
---text--sans--heading-xs-tracking: var(--font-tracking--normal);
+--text--base--display-lg: 900 clamp(2.5rem, 6vw + 1rem, 3.5rem)/1.125 var(--font-family--base);
+--text--base--display-lg-tracking: var(--font-tracking--tight);
+--text--base--heading-2xl: 500 2.25rem/1.25 var(--font-family--base);
+--text--base--heading-2xl-tracking: var(--font-tracking--tight);
+--text--base--heading-xl: 500 2rem/1.25 var(--font-family--base);
+--text--base--heading-xl-tracking: var(--font-tracking--tight);
+--text--base--heading-lg: 500 1.75rem/1.25 var(--font-family--base);
+--text--base--heading-lg-tracking: var(--font-tracking--tight);
+--text--base--heading-md: 500 1.5rem/1.25 var(--font-family--base);
+--text--base--heading-md-tracking: var(--font-tracking--normal);
+--text--base--heading-sm: 500 1.375rem/1.25 var(--font-family--base);
+--text--base--heading-sm-tracking: var(--font-tracking--normal);
+--text--base--heading-xs: 500 1.125rem/1.25 var(--font-family--base);
+--text--base--heading-xs-tracking: var(--font-tracking--normal);
 
 }
 
 @media (width >= 768px) {
 :root {
---text--sans--heading-2xl: 500 2.5rem/1.25 var(--font-family--sans);
---text--sans--heading-xl: 500 2.25rem/1.25 var(--font-family--sans);
---text--sans--heading-lg: 500 2rem/1.25 var(--font-family--sans);
---text--sans--heading-md: 500 1.75rem/1.25 var(--font-family--sans);
---text--sans--heading-md-tracking: var(--font-tracking--tight);
---text--sans--heading-sm: 500 1.5rem/1.25 var(--font-family--sans);
---text--sans--heading-xs: 500 1.25rem/1.25 var(--font-family--sans);
+--text--base--heading-2xl: 500 2.5rem/1.25 var(--font-family--base);
+--text--base--heading-xl: 500 2.25rem/1.25 var(--font-family--base);
+--text--base--heading-lg: 500 2rem/1.25 var(--font-family--base);
+--text--base--heading-md: 500 1.75rem/1.25 var(--font-family--base);
+--text--base--heading-md-tracking: var(--font-tracking--tight);
+--text--base--heading-sm: 500 1.5rem/1.25 var(--font-family--base);
+--text--base--heading-xs: 500 1.25rem/1.25 var(--font-family--base);
 }
 }
 
 @media (width >= 1280px) {
 :root {
---text--sans--heading-2xl: 500 3rem/1.125 var(--font-family--sans);
---text--sans--heading-xl: 500 2.5rem/1.25 var(--font-family--sans);
---text--sans--heading-lg: 500 2.25rem/1.25 var(--font-family--sans);
+--text--base--heading-2xl: 500 3rem/1.125 var(--font-family--base);
+--text--base--heading-xl: 500 2.5rem/1.25 var(--font-family--base);
+--text--base--heading-lg: 500 2.25rem/1.25 var(--font-family--base);
 }
 }
 
