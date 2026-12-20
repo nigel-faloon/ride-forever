@@ -48,7 +48,7 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
 
 .course-card h3 {
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--22) * 1px);
+  font-size: var(--font-scale--22);
   font-weight: var(--font-weight--base-black);
   line-height: var(--font-line-height--tight);
   text-transform: uppercase;
@@ -57,7 +57,7 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
 .course-card__content p {
   color: var(--colour--foreground-secondary);
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--16) * 1px);
+  font-size: var(--font-scale--16)
   font-weight: var(--font-weight--base-regular);
   line-height: var(--font-line-height--snug);
   letter-spacing: var(--font-tracking--wider);
@@ -82,9 +82,9 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
   border-block-start: 1px solid var(--colour--border-strong);
   color: var(--colour--foreground-secondary);
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--14) * 1px);
+  font-size: var(--font-scale--14);
   font-weight: var(--font-weight--base-medium);
-  line-height: calc(var(--font-line-height--body-100) * 1px);
+  line-height: var(--font-line-height--body-xs);
   letter-spacing: var(--font-tracking--wider);
   text-transform: uppercase;
 }
@@ -110,12 +110,13 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
   line-height: var(--font-line-height--snug);
   letter-spacing: var(--font-tracking--wider);
   text-decoration: underline;
-  text-underline-offset: .15em;
+  text-underline-offset: var(--space--050);
+   transition: text-decoration-color 200ms; /* Smooth transition for scale effect */
 }
 
 .course-card__link:hover {
-  background: var(--colour--background-transparent_hover);
-  color: var(--colour--foreground-primary_hover);
+  color: var(--colour-fixed--link-white_hover);
+  text-decoration-color: transparent;
 }
 
 .course-card__link:focus-visible {

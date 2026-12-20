@@ -29,7 +29,7 @@
   letter-spacing: var(--text--base--body-sm-tracking);
   color: var(--colour-fixed--link-white);
   text-decoration: underline var(--colour-fixed--link-underline-white);
-  text-underline-offset: 4px;
+  text-underline-offset: var(--space--050);
   transition: text-decoration-color 200ms; /* Smooth transition for scale effect */
 }
 
