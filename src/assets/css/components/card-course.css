@@ -57,7 +57,7 @@ transition: background-color 200ms ease, border-color 200ms ease, transform 200m
 .course-card__content p {
   color: var(--colour--foreground-secondary);
   font-family: var(--font-family--base);
-  font-size: var(--font-scale--16)
+  font-size: var(--font-scale--16);
   font-weight: var(--font-weight--base-regular);
   line-height: var(--font-line-height--snug);
   letter-spacing: var(--font-tracking--wider);
