@@ -186,7 +186,7 @@
 
 .card-provider__footer {
   align-items: flex-start;
-  border-block-start: calc(var(--border-width--100) * 1px) solid var(--colour--border-strong);
+  border-block-start: var(--border-width--100) solid var(--colour--border-strong);
   display: flex;
   flex-direction: column;
   gap: var(--space--200);
