@@ -142,7 +142,7 @@ ul, ol {
 
 @supports (border-shape: shape(from 0 0, close)) {
     .hero__image {
-        border: 4px solid var(--colour--border-brand-primary);
+        border: var(--border-width--400) solid var(--colour--border-brand-primary);
         clip-path: none;
 
         border-shape: shape(

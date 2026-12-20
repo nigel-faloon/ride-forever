@@ -11,8 +11,8 @@
 .card-provider__title {
   color: var(--colour--foreground-primary);
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--22) * 1px);
-  font-weight: var(--font-weight--base-regular);
+  font-size: var(--font-scale--22);
+  font-weight: var(--font-weight--base-medium);
   line-height: var(--font-line-height--snug);
   margin: 0;
 }
@@ -38,7 +38,7 @@
   color: var(--colour--foreground-tertiary);
   display: flex;
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--12) * 1px);
+  font-size: var(--font-scale--12);
   font-weight: var(--font-weight--base-bold);
   gap: var(--space--050);
   letter-spacing: var(--font-tracking--wide);
