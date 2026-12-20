@@ -129,37 +129,40 @@
 --border-width--400: 4;
 --border-width--500: 8;
 
+/* Moved typography variables to typography.css file to keep variables.css focused on spacing, layout, and borders. */
+
 /* TYPOGRAPHY */
 
 /* font-family */
 --font-family--base: "Satoshi-Variable", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, BlinkMacSystemFont, base-serif, base-serif;
 
-/* font-size */
---font-scale--10: 10;
---font-scale--12: 12;
---font-scale--14: 14;
---font-scale--16: 16;
---font-scale--18: 18;
---font-scale--20: 20;
---font-scale--22: 22;
---font-scale--24: 24;
---font-scale--28: 28;
---font-scale--32: 32;
---font-scale--36: 36;
---font-scale--40: 40;
---font-scale--44: 44;
---font-scale--48: 48;
---font-scale--52: 52;
---font-scale--56: 56;
---font-scale--60: 60;
---font-scale--64: 64;
---font-scale--68: 68;
---font-scale--72: 72;
---font-scale--76: 76;
---font-scale--80: 80;
---font-scale--84: 84;
---font-scale--88: 88;
---font-scale--92: 92;
+/* font-size - fixed sizes */
+/* namescale = px - changed from px (Figma) to rem to allow for scalable (accessible) typography */
+--font-scale--10: 0.625rem; /* 10px */
+--font-scale--12: 0.75rem; /* 12px */
+--font-scale--14: 0.875rem; /* 14px */
+--font-scale--16: 1rem; /* 16px */
+--font-scale--18: 1.125rem; /* 18px */
+--font-scale--20: 1.25rem; /* 20px */
+--font-scale--22: 1.375rem; /* 22px */
+--font-scale--24: 1.5rem; /* 24px */
+--font-scale--28: 1.75rem; /* 28px */
+--font-scale--32: 2rem; /* 32px */
+--font-scale--36: 2.25rem; /* 36px */
+--font-scale--40: 2.5rem; /* 40px */
+--font-scale--44: 2.75rem; /* 44px */
+--font-scale--48: 3rem; /* 48px */
+--font-scale--52: 3.25rem; /* 52px */
+--font-scale--56: 3.5rem; /* 56px */
+--font-scale--60: 3.75rem; /* 60px */
+--font-scale--64: 4rem; /* 64px */
+--font-scale--68: 4.25rem; /* 68px */
+--font-scale--72: 4.5rem; /* 72px */
+--font-scale--76: 4.75rem; /* 76px */
+--font-scale--80: 5rem; /* 80px */
+--font-scale--84: 5.25rem; /* 84px */
+--font-scale--88: 5.5rem; /* 88px */
+--font-scale--92: 5.75rem; /* 92px */ 
 
 /* font-weight */
 --font-weight--base-light: 300;

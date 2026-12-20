@@ -127,12 +127,7 @@
 .site-header__nav-link:hover,
 .site-header__nav-link:active {
   background-color: var(--colour--background-primary_hover);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
 }
-
 .site-header__nav-name,
 .site-header__nav-translation {
   display: block;
@@ -153,7 +148,8 @@
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+  text-underline-offset: 0.25em;
+  text-decoration-skip-ink: auto;
 }
 
 .site-header__visually-hidden {

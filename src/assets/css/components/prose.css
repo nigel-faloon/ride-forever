@@ -1,7 +1,7 @@
 .prose > *:not(:first-child) {
       margin-block-start: 1em;
 }
-.prose p {
+/*.prose p {
       margin-block-start: 1em;
       margin-block-end: 1em;
-}
+}*/

@@ -5,44 +5,47 @@
 /* font-family */
 --font-family--base: "Satoshi-Variable", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, BlinkMacSystemFont, base-serif, base-serif;
 
-/* font-scale - fixed sizes */
---font-scale--10: 10;
---font-scale--12: 12;
---font-scale--14: 14;
---font-scale--16: 16;
---font-scale--18: 18;
---font-scale--20: 20;
---font-scale--22: 22;
---font-scale--24: 24;
---font-scale--28: 28;
---font-scale--32: 32;
---font-scale--36: 36;
---font-scale--40: 40;
---font-scale--44: 44;
---font-scale--48: 48;
---font-scale--52: 52;
---font-scale--56: 56;
---font-scale--60: 60;
---font-scale--64: 64;
---font-scale--68: 68;
---font-scale--72: 72;
---font-scale--76: 76;
---font-scale--80: 80;
---font-scale--84: 84;
---font-scale--88: 88;
---font-scale--92: 92;
+/* 1rem = 16px */
 
-/* font-scale - fluid heading sizes */
+/* font-size - fixed sizes */
+/* namescale = px - changed from px (Figma) to rem to allow for scalable (accessible) typography */
+--font-scale--10: 0.625rem; /* 10px */
+--font-scale--12: 0.75rem; /* 12px */
+--font-scale--14: 0.875rem; /* 14px */
+--font-scale--16: 1rem; /* 16px */
+--font-scale--18: 1.125rem; /* 18px */
+--font-scale--20: 1.25rem; /* 20px */
+--font-scale--22: 1.375rem; /* 22px */
+--font-scale--24: 1.5rem; /* 24px */
+--font-scale--28: 1.75rem; /* 28px */
+--font-scale--32: 2rem; /* 32px */
+--font-scale--36: 2.25rem; /* 36px */
+--font-scale--40: 2.5rem; /* 40px */
+--font-scale--44: 2.75rem; /* 44px */
+--font-scale--48: 3rem; /* 48px */
+--font-scale--52: 3.25rem; /* 52px */
+--font-scale--56: 3.5rem; /* 56px */
+--font-scale--60: 3.75rem; /* 60px */
+--font-scale--64: 4rem; /* 64px */
+--font-scale--68: 4.25rem; /* 68px */
+--font-scale--72: 4.5rem; /* 72px */
+--font-scale--76: 4.75rem; /* 76px */
+--font-scale--80: 5rem; /* 80px */
+--font-scale--84: 5.25rem; /* 84px */
+--font-scale--88: 5.5rem; /* 88px */
+--font-scale--92: 5.75rem; /* 92px */ 
+
+/* font-size - fluid heading sizes */
 /* @link https://madegooddesigns.com/tools/clamp-calculator/#a=320%2C1472%2C16%2Cvw%2C3%3Bfont-scale-heading-xs%3A18-20%7Cfont-scale-heading-sm%3A22-24%7Cfont-scale-heading-md%3A24-28%7Cfont-scale-heading-lg%3A28-32%7Cfont-scale-heading-xl%3A32-36%7Cfont-scale-heading-2xl%3A36-40%7Cfont-scale-display-lg%3A40-56%7Cfont-scale-display-xl%3A48-72%7Cfont-scale-display-2xl%3A56-88 */
---font-scale--heading-xs: clamp(1.125rem, 1.09rem + 0.174vw, 1.25rem);
---font-scale--heading-sm: clamp(1.375rem, 1.34rem + 0.174vw, 1.5rem);
---font-scale--heading-md: clamp(1.5rem, 1.431rem + 0.347vw, 1.75rem);
---font-scale--heading-lg: clamp(1.75rem, 1.681rem + 0.347vw, 2rem);
---font-scale--heading-xl: clamp(2rem, 1.931rem + 0.347vw, 2.25rem);
---font-scale--heading-2xl: clamp(2.25rem, 2.181rem + 0.347vw, 2.5rem);
---font-scale--display-lg: clamp(2.5rem, 2.222rem + 1.389vw, 3.5rem);
---font-scale--display-xl: clamp(3rem, 2.583rem + 2.083vw, 4.5rem);
---font-scale--display-2xl: clamp(3.5rem, 2.944rem + 2.778vw, 5.5rem);
+--font-scale--heading-xs: clamp(1.125rem, 1.09rem + 0.174vw, 1.25rem); /* 18px ⟶ 20px */
+--font-scale--heading-sm: clamp(1.375rem, 1.34rem + 0.174vw, 1.5rem); /* 22px ⟶ 24px */
+--font-scale--heading-md: clamp(1.5rem, 1.431rem + 0.347vw, 1.75rem); /* 24px ⟶ 28px */
+--font-scale--heading-lg: clamp(1.75rem, 1.681rem + 0.347vw, 2rem); /* 28px ⟶ 32px */
+--font-scale--heading-xl: clamp(2rem, 1.931rem + 0.347vw, 2.25rem); /* 32px ⟶ 36px */
+--font-scale--heading-2xl: clamp(2.25rem, 2.181rem + 0.347vw, 2.5rem); /* 36px ⟶ 40px */
+--font-scale--display-lg: clamp(2.5rem, 2.014rem + 2.431vw, 4.25rem); /* 40px ⟶ 68px - modified from Accent*/
+--font-scale--display-xl: clamp(3rem, 2.583rem + 2.083vw, 4.5rem); /* 48px ⟶ 72px */
+--font-scale--display-2xl: clamp(3.5rem, 2.944rem + 2.778vw, 5.5rem); /* 56px ⟶ 88px */
 
 /* font-weight */
 --font-weight--base-light: 300;
@@ -59,12 +62,12 @@
 --font-line-height--normal: 1.5;
 --font-line-height--relaxed: 1.625;
 
-/* line-height body */
---font-line-height--body-xl: 28;
---font-line-height--body-lg: 24;
---font-line-height--body-md: 22;
---font-line-height--body-sm: 20;
---font-line-height--body-xs: 16;
+/* line-height body - ensure to tranlsate these to rem from Figma*/
+--font-line-height--body-xl: 1.75rem;
+--font-line-height--body-lg: 1.5rem;
+--font-line-height--body-md: 1.375rem;
+--font-line-height--body-sm: 1.25rem;
+--font-line-height--body-xs: 1rem;
 
 /* letter-spacing (tracking) */
 --font-tracking--tighter: -0.025em; /* tight tracking for display headings */
@@ -99,8 +102,17 @@ body {
 /* 2. Default styles */
 @layer default {
 
-    h1 {
-        font-size: var(--font-scale--display-xl);
+  /* Shared heading properties */
+
+  :is(h2, h3, h4, h5, h6) {
+      font-weight: var(--font-weight--base-medium);
+      line-height: var(--font-line-height--tight);
+      letter-spacing: var(--font-tracking--normal);
+      color: var(--colour--foreground-primary);
+  }
+  
+  h1 {
+        font-size: var(--font-scale--display-lg);
         font-weight: var(--font-weight--base-black);
         line-height: var(--font-line-height--close);
         letter-spacing: var(--font-tracking--tight);
@@ -128,21 +140,12 @@ body {
         font-size: var(--font-scale--heading-xs);
     }
 
-    /* Shared heading properties */
-
-    :is(h2, h3, h4, h5, h6) {
-        font-weight: var(--font-weight--base-medium);
-        line-height: var(--font-line-height--tight);
-        letter-spacing: var(--font-tracking--normal);
-        color: var(--colour--foreground-primary);
-    }
-
-    /* Body typography */
+    /* Default body typography */
 
     :is(p, ul, ol){
         font-size: var(--font-scale--16);
         font-weight: var(--font-weight--base-regular);
-        line-height: var(--font-line-height--relaxed);
+        line-height: var(--font-line-height--snug);
         letter-spacing: var(--font-tracking--wide);
         color: var(--colour--foreground-secondary);
     }
@@ -151,6 +154,11 @@ body {
         /* list-style-position: inside; */
         padding-left: 1.5rem
     }
+
+    /* Long-form prose body typography */
+   .prose :is(p, ul, ol) {
+      line-height: var(--font-line-height--relaxed);
+}
 }
 
 /* 3. Typography utility classes — map 1:1 to Figma text styles

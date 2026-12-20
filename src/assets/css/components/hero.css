@@ -49,13 +49,10 @@ ul, ol {
 
 /* Heading */
 
-.hero__heading {
+.hero__heading h1 {
   margin: 0;
   align-self: stretch;
   color: var(--colour-fixed--foreground-ondark);
-  font: var(--text--base--display-lg);
-  letter-spacing: var(--text--base--display-lg-tracking);
-  text-transform: uppercase;
 }
 
 .hero__subtitle {
@@ -63,8 +60,9 @@ ul, ol {
   max-width: 500px;
   align-self: stretch;
   color: var(--colour-fixed--foreground-ondark-tertiary);
-  font: var(--text--base--heading-xs);
-  letter-spacing: var(--text--base--heading-xs-tracking);
+  font-size: var(--font-scale--heading-xs);
+  line-height: var(--font-line-height--tight);
+  letter-spacing: var(--font-tracking--normal);
   font-weight: var(--font-weight--base-regular);
 }
 
@@ -260,6 +258,6 @@ ul, ol {
 
 /* >= 1280px (LG+) */
 
-.hero__heading {
+/*.hero__heading {
   max-width: 75%;
-}
+} */
