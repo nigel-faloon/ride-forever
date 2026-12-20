@@ -1,5 +1,5 @@
 .card-provider {
-  border: calc(var(--border-width--200) * 1px) solid var(--colour--border-strong);
+  border: var(--border-width--200) solid var(--colour--border-strong);
   border-radius: var(--border-radius--150);
   box-sizing: border-box;
   display: flex;
@@ -208,7 +208,7 @@
 .card-provider__gear-copy {
   color: var(--colour--foreground-primary);
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--14) * 1px);
+  font-size: var(--font-scale--14);
   font-weight: var(--font-weight--base-medium);
   letter-spacing: var(--font-tracking--wider);
   line-height: var(--font-line-height--snug);
@@ -223,7 +223,7 @@
 }
 
 .card-provider__website-link:focus-visible {
-  outline: calc(var(--border-width--300) * 1px) solid var(--colour--border-focus-default);
+  outline: var(--border-width--300) solid var(--colour--border-focus-default);
   outline-offset: var(--space--025);
 }
 

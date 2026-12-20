@@ -18,17 +18,17 @@
 .select__input {
   appearance: none;
   background-color: var(--colour--background-primary);
-  border: calc(var(--border-width--100) * 1px) solid var(--colour--border-field-rest);
+  border: var(--border-width--100) solid var(--colour--border-field-rest);
   border-radius: var(--border-radius--075);
   box-sizing: border-box;
   color: var(--colour--foreground-secondary);
   cursor: pointer;
   font-family: var(--font-family--base);
-  font-size: calc(var(--font-scale--18) * 1px);
+  font-size: var(--font-scale--18);
   font-weight: var(--font-weight--base-regular);
   letter-spacing: var(--font-tracking--wide);
-  line-height: calc(var(--font-line-height--body-400) * 1px);
-  min-height: calc(var(--space--600) * 1px);
+  line-height: var(--font-line-height--body-400);
+  min-height: var(--space--600);
   padding: var(--space--100) calc(var(--space--400) + var(--space--100)) var(--space--100) var(--space--125);
   width: 100%;
 }
@@ -39,7 +39,7 @@
 
 .select__input:focus-visible {
   border-color: var(--colour--border-field-selected);
-  outline: calc(var(--border-width--300) * 1px) solid var(--colour--border-focus-default);
+  outline: var(--border-width--300) solid var(--colour--border-focus-default);
   /*outline-offset: var(--space--025);*/
 }
 

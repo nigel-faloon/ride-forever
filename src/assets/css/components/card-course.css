@@ -6,7 +6,7 @@
   flex-direction: column;
   gap: var(--space--300);
   padding: var(--card--padding);
-  border: calc(var(--border-width--200) * 1px) solid var(--colour--border-strong);
+  border: var(--border-width--200) solid var(--colour--border-strong);
   border-radius: var(--border-radius--150);
   background: var(--colour--background-primary);
 

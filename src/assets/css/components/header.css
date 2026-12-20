@@ -5,7 +5,7 @@
 .site-header {
   --site-header-control-size: calc(var(--space--500) + var(--space--050));
   background-color: var(--colour-fixed--background-dark);
-  border-bottom: calc(var(--border-width--100) * 1px) solid var(--colour--border-muted);
+  border-bottom: var(--border-width--100) solid var(--colour--border-muted);
   color: var(--colour-fixed--link-ondark);
 }
 
@@ -62,7 +62,7 @@
   background-color: currentColor;
   content: "";
   display: none;
-  height: calc(var(--border-width--200) * 1px);
+  height: var(--border-width--200);
   left: 50%;
   position: absolute;
   top: 50%;
@@ -84,12 +84,12 @@
 
 .site-header__menu-button:focus-visible,
 .site-header__nav-link:focus-visible {
-  outline: calc(var(--border-width--300) * 1px) solid var(--colour--border-focus-default);
+  outline: var(--border-width--300) solid var(--colour--border-focus-default);
   outline-offset: var(--space--025);
 }
 
 .site-header__navigation {
-  border-top: calc(var(--border-width--100) * 1px) solid var(--colour--border-muted);
+  border-top: var(--border-width--100) solid var(--colour--border-muted);
   display: none;
 }
 

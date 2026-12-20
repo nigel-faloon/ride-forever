@@ -1,6 +1,6 @@
 .site-footer {
   background-color: var(--colour-fixed--background-dark);
-  border-top: calc(var(--border-width--100) * 1px) solid var(--colour--border-muted);
+  border-top: var(--border-width--100) solid var(--colour--border-muted);
   box-sizing: border-box;
   color: var(--colour-fixed--foreground-ondark);
   font-family: var(--font-family--base);
@@ -67,7 +67,7 @@
 .site-footer__link:focus-visible,
 .site-footer__brand:focus-visible,
 .site-footer__partner:focus-visible {
-  outline: calc(var(--border-width--300) * 1px) solid var(--colour--border-focus-default);
+  outline: var(--border-width--300) solid var(--colour--border-focus-default);
   outline-offset: var(--space--025);
 }
 
